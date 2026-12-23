@@ -178,6 +178,25 @@ Complete after performing the activity.
 5. (optional)
 Complete after performing the activity.
 Screenshots
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.PNG)
+
+### Applications
+![Applications](screenshots/applications.PNG)
+![Applications 2](screenshots/applications2.PNG)
+
+### Interviews
+![Interviews](screenshots/interviews.PNG)
+![Interviews 2](screenshots/interviews1.PNG)
+
+### Tasks
+![Tasks](screenshots/task.PNG)
+![Tasks 2](screenshots/task1.PNG)
+
+### Settings
+![Settings](screenshots/settings.PNG)
 Add screenshots of the running application to a screenshots/ folder and embed them here before submission. Suggested screenshots are the Dashboard, Applications, Interviews, and Tasks pages.
 Possible future improvements
 User authentication and individual student accounts
